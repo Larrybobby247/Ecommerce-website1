@@ -1,0 +1,35 @@
+<div class="cart-box">
+  <div class="cart-img">
+    <img src="images/electronic-store-product-image-16-300x300.jpg" alt="" />
+  </div>
+  <div class="cart-details">
+    <div class="cart-names">
+      <p>
+        Compact Pulsator Washer for Clothes, .9 Cubic ft. Tub, White, BPAB10WH
+      </p>
+      <i>x</i>
+    </div>
+    <div class="cart-quantity">
+      <input type="number" name="" id="quantity" value="1" min="1" max="50" />
+      <p>$259.00</p>
+    </div>
+  </div>
+</div>
+
+<div class="cart-box">
+  <div class="cart-img">
+    <img src="images/electronic-store-product-image-16-300x300.jpg" alt="" />
+  </div>
+  <div class="cart-details">
+    <div class="cart-names">
+      <p>
+        Compact Pulsator Washer for Clothes, .9 Cubic ft. Tub, White, BPAB10WH
+      </p>
+      <i>x</i>
+    </div>
+    <div class="cart-quantity">
+      <input type="number" name="" id="quantity" value="1" min="1" max="50" />
+      <p>$259.00</p>
+    </div>
+  </div>
+</div>

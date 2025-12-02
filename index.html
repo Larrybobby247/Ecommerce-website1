@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ecommerce website design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+<body>
+    <div class="nav-container">
+        <div class="nav-1">
+            <p>24/7 Customer service <span style="font-weight: bold;">1-800-234-5678</span></p>
+            <div class="orders">
+                <p>Shipping & return</p>
+                <p>Track order</p>
+            </div>
+        </div>
+        <div class="main-nav">
+            <div class="title">
+                <p id="open-nav">=</p>
+                <a class="logo" href="#">
+                    <img src="images/electronic-store-logo.svg" alt="">
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="text" class="search" placeholder="Search product..." id="">
+                <i class="fa fa-search" aria-hidden="true" class="search-input"></i>
+            </div>
+            <div id="cart-btn-md" class="cart-btn"><a href="#"><i class="fa fa-shopping-basket" aria-hidden="true"></i><span id="count-md">0</span></a></div>
+        </div>
+        <ul class="nav-3">
+            <li id="all-products">
+                <div class="products-sec">
+                    <a href="#">All products</a>
+                    <p class="open-categories" id="open-categories">></p>
+                </div>
+                <div class="product-cat">
+                    <ul class="product-cat-md">
+                        <li><a href="#air-conditioner">> Air conditioner</a></li>
+                        <li><a href="#kitchen-appliances">> Kitchen appliances</a></li>
+                        <li><a href="#pc-laptop">> PCs & Laptop</a></li>
+                        <li><a href="#gadget">> Gadget</a></li>
+                        <li><a href="#smart-home">> Smart home</a></li>
+                    </ul>
+                </div>
+
+            </li>
+            <li><a href="#home-appliances">Home appliances</a></li>
+            <li><a href="#audio-video">Audio & video</a></li>
+            <li><a href="#refrigerator">Refrigerator</a></li>
+            <li><a href="#">New arrivals</a></li>
+            <li><a href="#today-deals">Today's deal</a></li>
+            <li><a href="#">Gift cards</a></li>
+            <li id="cart-btn" class="cart-btnn"><a href="#"><i class="fa fa-shopping-basket" aria-hidden="true"></i><span id="count">0</span></a></li>
+            <li class="login"><a href="#">Log in</a></li>
+            
+
+        </ul>
+    </div>
+
+    <div class="main-body">
+        <div class="right-box">
+            <img src="images/electronic-store-brand-logo-00.png" alt="">
+            <h1>The best home entertainment system is here</h1>
+            <p style="margin-bottom: 25px;">Sit diam odio eget rhoncus volutpat est nibh velit posuere egestas.</p>
+            <a href="#">Shop now</a>
+        </div>
+        <div class="services">
+            <div class="service">
+                <div>
+
+                </div>
+                <div class="">
+                    <p style="font-weight: bold;" class="service-name">Free shipping</p>
+                    <p style="color: #8e8e8e; font-size: 13px">When you spend $80 or more</p>
+                </div>
+            </div>
+            <div class="service">
+                <div>
+
+                    <i class="fa fa-commenting" aria-hidden="true"></i>
+                </div>
+                <div class="">
+                    <p style="font-weight: bold;">We are availabel 24/7</p>
+                    <p style="color: #8e8e8e; font-size: 13px">Need help? contact us anytime</p>
+                </div>
+            </div>
+            <div class="service">
+                <div>
+                    <i class="fa fa-repeat" aria-hidden="true"></i>
+                </div>
+                <div class="">
+                    <p style="font-weight: bold;">Satisfied or return</p>
+                    <p style="color: #8e8e8e; font-size: 13px">Easy 30-day return policy</p>
+                </div>
+            </div>
+            <div class="service">
+                <div>
+                    <i class="fa fa-credit-card-alt" aria-hidden="true"></i>
+                </div>
+                <div class="">
+                    <p style="font-weight: bold;">100% secure payments</p>
+                    <p style="color: #8e8e8e; font-size: 13px">Visa, Mastercard, Stripe, PayPal</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <ul class="product-lists" id="product-lists">
+        <li><a href="#air-conditioner">Air conditioner</a></li>
+        <li><a href="#kitchen-appliances">Kitchen appliances</a></li>
+        <li><a href="#pc-laptop">PCs & Laptop</a></li>
+        <li><a href="#gadget">Gadget</a></li>
+        <li><a href="#smart-home">Smart home</a></li>
+    </ul>
+
+    <!-- Cart -->
+
+    <div class="cart" id="cart">
+        <div class="cart-container" id="cart_container">
+            <div class="cart-name">
+                <h4>Shopping Cart</h4>
+                <h4 style="cursor: pointer;" id="close-cart">X</h4>
+            </div>
+            <hr>
+            <div class="cart-boxes" id="cart-boxes">
+                
+            </div>
+            
+            <hr>
+            <div class="checkout" id="checkout">
+                <div class="subtotal">
+                    <p>Subtotal:</p>
+                    <p id="subtotal">0</p>
+                </div>
+                <hr>
+                <div class="checkout-btns">
+                    <input type="button" value="View cart">
+                    <input type="button" value="Checkout" id="checkout-btn">
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- Products -->
+     <div class="categories">
+        <div class="category">
+            <img src="images/electronic-store-category-image-06.jpg" alt="">
+            <div>
+
+                <h5>AIR CONDITIONER</h5>
+                <p>4 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-08.jpg" alt="">
+            <div>
+
+                <h5>AUDIO & VIDEO</h5>
+                <p>5 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-02.jpg" alt="">
+            <div>
+
+                <h5>GADGETS</h5>
+                <p>6 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-07.jpg" alt="">
+            <div>
+
+                <h5>HOME APPLIANCES</h5>
+                <p>5 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-05.jpg" alt="">
+            <div>
+
+                <h5>KITCHEN APPLICATION</h5>
+                <p>6 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-03.jpg" alt="">
+            <div>
+
+                <h5>PCS & LAPTOP</h5>
+                <p>4 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-04.jpg" alt="">
+            <div>
+
+                <h5>REFRIGERATOR</h5>
+                <p>4 PRODUCTS</p>
+            </div>
+        </div>
+        <div class="category">
+            <img src="images/electronic-store-category-image-01.jpg" alt="">
+            <div>
+
+                <h5>SMART HOME</h5>
+                <p>5 PRODUCTS</p>
+            </div>
+        </div>
+     </div>
+
+     <!-- flash sales -->
+
+     <div class="flash-sales">
+        <div>
+            <img src="images/electronic-store-promotional-banner-2.jpg" alt="">
+            <img src="images/electronic-store-promotional-banner-1.jpg" alt="">
+        </div>
+     </div>
+
+     <!-- Today's best deal -->
+      <div class="deals" id="today-deals">
+        <div class="section-head">
+            <h2>Today's best deal</h2>
+            <a href="#">See more</a>
+        </div>
+        <div class="product-deals">
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-27-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true" ></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>Multigroomer All-in-One Trimmer Series 5000, 23 Piece Mens Grooming Kit</h3>
+                <div class="price-tag">
+                    <strike>$49.00</strike>
+                    <p>$44.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-28-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Smart Speaker with Alexa Voice Control Built-in Compact Size with Incredible Sound for Any Room</h3>
+                <div class="price-tag">
+                    <strike>$249.00</strike>
+                    <p>$219.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-2-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Home Speaker 500: Smart Bluetooth Speaker with Alexa Voice Control Built-In, White</h3>
+                <div class="price-tag">
+                    <strike>$229.00</strike>
+                    <p>$209.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-21-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    Note 10 Pro 128GB 6GB RAM Factory Unlocked (GSM ONLY) International Model</h3>
+                <div class="price-tag">
+                    <strike>$699.00</strike>
+                    <p>$659.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-22-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>
+                    5G Unlocked Smartphone,12GB RAM+256GB Storage120Hz Fluid Display Hasselblad Quad Camera 65W Ultra Fast Charge 50W Wireless Charge</h3>
+                <div class="price-tag">
+                    <strike>$1,299.00</strike>
+                    <p>$1,199.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-36-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>5G Factory Unlocked Android Cell Phone 128GB Pro-Grade Camera 30X Space Zoom Night Mode, Space Grey</h3>
+                <div class="price-tag">
+                    <strike>$1,099.00</strike>
+                    <p>$999.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-18-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>13 Ultrabook Gaming Laptop: Intel Core i7-1165G7 4 Core, NVIDIA GeForce GTX 1650 Ti Max-Q, 13.3″ 1080p 120Hz, 16GB RAM, 512GB SSD, CNC Aluminum, Chroma RGB, Thunderbolt 4</h3>
+                <div class="price-tag">
+                    <strike>$1,499.00</strike>
+                    <p>$1,399.00</p>
+                </div>
+            </div>
+
+            <div class="deal">
+                <div class="deal-img">
+                    <img src="images/electronic-store-product-image-19-300x300.jpg" alt="">
+                    <p>Sale!</p>
+                    <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                </div>
+                <div class="stars">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                <h3>15.6″ FHD Display Laptop – Intel i7 – Intel HD Graphics 6000 , Webcam, WiFi, Bluetooth, HDMI, Windows 11,Grey</h3>
+                <div class="price-tag">
+                    <strike>$1,029.00</strike>
+                    <p>$999.00</p>
+                </div>
+            </div>
+        </div>
+
+      </div>
+
+      <!-- Selections -->
+       <div class="devices">
+        <div class="device">
+            <h1>Wireless headphones</h1>
+            <p>Starting at $49</p>
+            <a href="#">Shop now</a>
+            <img src="images/electronic-store-wireless-headphone.png" alt="">
+        </div>
+        <div class="device bg-device1">
+            <h1>Grooming</h1>
+            <p>Starting at $49</p>
+            <a href="#">Shop now</a>
+            <img src="images/electronic-store-grooming.png" alt="">
+        </div>
+        <div class="device bg-device2">
+            <h1>Video games</h1>
+            <p>Starting at $49</p>
+            <a href="#">Shop now</a>
+            <img src="images/electronic-store-video-games.png" alt="">
+        </div>
+       </div>
+
+       <!-- Audio & Video -->
+        <div class="categories-prod" id="audio-video">
+            <div class="section-head">
+                <h2>Audio & Video</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-40-300x300.jpg" alt="">
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Max SR Home Theater Surround Sound Bar HDMI, Optical Cables, Wireless Subwoofer & Two Speakers</h3>
+                    <div class="price-tag">
+                        
+                        <p>$629.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-41-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>V-Series 5.1 Home Theater Sound Bar with Dolby Audio, Bluetooth, Wireless Subwoofer, Voice Assistant Compatible</h3>
+                    <div class="price-tag">
+                        <strike>$799.00</strike>
+                        <p>$749.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-39-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>OLED C1 Series 55” 4k Smart TV (3840 x 2160), 120Hz Refresh Rate, AI-Powered 4K, Dolby Cinema, WiSA Ready, Gaming Mode</h3>
+                    <div class="price-tag">
+                        
+                        <p>$1,249.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-38-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        X80J 55 Inch TV: 4K Ultra HD LED Smart Google TV with Dolby Vision HDR</h3>
+                    <div class="price-tag">
+                        <strike>$1,449.00</strike>
+                        <p>$1,329.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <!-- Home Appliances -->
+
+        <div class="categories-prod margin-1" id="home-appliances">
+            <div class="section-head">
+                <h2>Home appliances</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-27-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Multigroomer All-in-One Trimmer Series 5000, 23 Piece Mens Grooming Kit</h3>
+                    <div class="price-tag">
+                        <strike>$49.00</strike>
+                        <p>$44.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-12-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Compact Pulsator Washer for Clothes, .9 Cubic ft. Tub, White, BPAB10WH</h3>
+                    <div class="price-tag">
+                        <strike>$319.00</strike>
+                        <p>$259.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-14-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Full-Automatic Compact Washer with Wheels, 1.6 cu. ft, 11 lbs capacity with 6 Wash Programs Washer</h3>
+                    <div class="price-tag">
+                        <strike>$309.00</strike>
+                        <p>$279.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-19-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Small Space Heat Pump Dryer with Sensor Dry, 12 Preset Machine Cycles, 40 Minute Express Drying</h3>
+                    <div class="price-tag">
+                        
+                        <p>$349.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+
+        <!-- Air Conditioner -->
+
+        <div class="categories-prod margin-1" id="air-conditioner">
+            <div class="section-head">
+                <h2>Air Conditioner</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-9-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Air Conditioner 5000 BTU, Efficient Cooling for Smaller Areas Like Bedrooms and Guest Rooms</h3>
+                    <div class="price-tag">
+                        <strike>$159.00</strike>
+                        <p>$139.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-10-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Dual Hose Portable Air Conditioner, Dehumidifier, Fan with Activated Carbon Filter in Platinum</h3>
+                    <div class="price-tag">
+                        
+                        <p>$149.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-11-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Star 9,500 BTU 115V Dual Inverter Window Air Conditioner with Wi-Fi Control</h3>
+                    <div class="price-tag">
+                        
+                        <p>$199.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-16-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        BTU 115V Window-Mounted Air Conditioner with Remote Control White</h3>
+                    <div class="price-tag">
+                        
+                        <p>$179.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <!-- Advert -->
+        <div class="advert">
+            <img src="images/electronic-store-promotional-banner-fwidth-1.jpg" alt="">
+        </div>
+
+
+        <!-- Kitchen appliances -->
+        <div class="categories-prod margin-1" id="kitchen-appliances">
+            <div class="section-head">
+                <h2>Kitchen appliances</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-4-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>0.9 Cubic Feet Capacity 900 Watts Kitchen Essentials for the Countertop Stainless Steel</h3>
+                    <div class="price-tag">
+                        <strike>$599.00</strike>
+                        <p>$559.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-3-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Microwave Oven with Smart Sensor Easy Clean Interior ECO Mode 1.2 Cu Ft Stainless Steel</h3>
+                    <div class="price-tag">
+                        <strike>$529.00</strike>
+                        <p>$509.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-8-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Double Door Mini Fridge with Freezer for Office or Dorm with Adjustable Remove Glass Shelves</h3>
+                    <div class="price-tag">
+                        
+                        <p>$479.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-6-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>36″ Side-by-Side Refrigerator and Freezer with 25 Cubic Ft. Total Capacity, Black</h3>
+                    <div class="price-tag">
+                        <strike>$799.00</strike>
+                        <p>$749.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <!-- Refrigerator -->
+        <div class="categories-prod margin-1" id="refrigerator">
+            <div class="section-head">
+                <h2>Refrigerator</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-8-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Double Door Mini Fridge with Freezer for Office or Dorm with Adjustable Remove Glass Shelves</h3>
+                    <div class="price-tag">
+                        
+                        <p>$479.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-6-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        36″ Side-by-Side Refrigerator and Freezer with 25 Cubic Ft. Total Capacity, Black</h3>
+                    <div class="price-tag">
+                        <strike>$799.00</strike>
+                        <p>$749.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-7-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        Mini Fridge with Freezer for Bedroom Office or Dorm with Adjustable Remove Glass Shelves Compact Refrigerator</h3>
+                    <div class="price-tag">
+                        <strike>$499.00</strike>
+                        <p>$449.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-5-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>
+                        2 Door Apartment Size Refrigerator with Freezer, 7.2 cu ft, Platinum Series, Stainless Steel</h3>
+                    <div class="price-tag">
+                        <strike>$899.00</strike>
+                        <p>$849.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <!-- Advert -->
+        <div class="advert">
+            <img src="images/electronic-store-promotional-banner-fwidth-2.jpg" alt="">
+        </div>
+
+        <!-- PCs & Laptop -->
+        <div class="categories-prod margin-1" id="pc-laptop">
+            <div class="section-head">
+                <h2>PCs & Laptop</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-17-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>14″ FHD Ultrabook (400 nits) with 10th Gen Intel i7-10510U Processor up to 4.90 GHz, 1 TB PCIe SSD, 16GB RAM, and Windows 11 Pro</h3>
+                    <div class="price-tag">
+                        
+                        <p>$1,099.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-37-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>15.6″ Rugged Ultrabook – 4K UHD – 3840 x 2160 – Intel Core i7 11th Gen i7-1195G7 2.90 GHz – 32 GB RAM – 1 TB SSD – Carbon Gray
+                    </h3>
+                    <div class="price-tag">
+                        
+                        <p>$799.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-18-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>13 Ultrabook Gaming Laptop: Intel Core i7-1165G7 4 Core, NVIDIA GeForce GTX 1650 Ti Max-Q, 13.3″ 1080p 120Hz, 16GB RAM, 512GB SSD, CNC Aluminum, Chroma RGB, Thunderbolt 4</h3>
+                    <div class="price-tag">
+                        <strike>$1,499.00</strike>
+                        <p>$1,399.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-19-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>15.6″ FHD Display Laptop – Intel i7 – Intel HD Graphics 6000 , Webcam, WiFi, Bluetooth, HDMI, Windows 11,Grey</h3>
+                    <div class="price-tag">
+                        <strike>$1,029.00</strike>
+                        <p>$999.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <!-- Gadget -->
+
+        <div class="categories-prod margin-1" id="gadget">
+            <div class="section-head">
+                <h2>Gadget</h2>
+                <a href="#">See more</a>
+            </div>
+            <div class="product-deals">
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-25-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Mirrorless Vlogging Camera Polaroid Kit with EF-M 15-45mm Lens, Black</h3>
+                    <div class="price-tag">
+                        
+                        <p>$599.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-26-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>4K Digital Camera, 12-32mm and 45-150mm Lens Bundle, 16 Megapixel Kit, 5 Axis In-Body Dual Image Stabilization, Black</h3>
+                    <div class="price-tag">
+                        
+                        <p>$799.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-20-300x300.jpg" alt="">
+                        
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Android Tablet 10.5” LCD Screen 64GB Storage Long-Lasting Battery Kids Content Smart Switch Expandable Memory</h3>
+                    <div class="price-tag">
+                        
+                        <p>$599.00</p>
+                    </div>
+                </div>
+                <div class="deal">
+                    <div class="deal-img">
+                        <img src="images/electronic-store-product-image-21-300x300.jpg" alt="">
+                        <p>Sale!</p>
+                        <i class="fa fa-shopping-basket" aria-hidden="true" id="add-to-cart"></i>
+                    </div>
+                    <div class="stars">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h3>Note 10 Pro 128GB 6GB RAM Factory Unlocked (GSM ONLY) International Model</h3>
+                    <div class="price-tag">
+                        <strike>$699.00</strike>
+                        <p>$659.00</p>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <!-- Brand's deal -->
+         <div class="brand-deal">
+            <div class="details">
+                <h4>Brand's deal</h4>
+                <h1>Save up to $200 on select Samsung washing machine</h1>
+                <p style="font-size: 17px;">Tortor purus et quis aenean tempus tellus fames.</p>
+                <a href="#">Shop now</a>
+            </div>
+            <div class="brand-deal-img">
+                <img src="images/electronic-store-promotional-banner-hwidth-1.jpg" alt="">
+            </div>
+         </div>
+
+         <!-- Top brands -->
+
+         <div class="top-brands">
+            <h2>Top brands</h2>
+            <div class="brand-imgs">
+                <div>
+                    <img src="images/electronic-store-top-brand-logo-6.svg" alt="">
+                </div>
+                <div>
+                    <img src="images/electronic-store-top-brand-logo-5.svg" alt="">
+                </div>
+                <div>
+                    <img src="images/electronic-store-top-brand-logo-4.svg" alt="">
+                </div>
+                <div>
+                    <img src="images/electronic-store-top-brand-logo-3.svg" alt="">
+                </div>
+                <div>
+                    <img src="images/electronic-store-top-brand-logo-2.svg" alt="">
+                </div>
+                <div>
+                    <img src="images/electronic-store-top-brand-logo-1.svg" alt="">
+                </div>
+            </div>
+         </div>
+
+         <!-- Testimonials -->
+
+         <div class="testimonials">
+            <h2>What is everyone saying?</h2>
+            <div class="comments">
+                <div class="comment">
+                    <div class="stars margin-0">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p>Dolores porro laboriosam molestias est quo. Et et eos. Ab error modi labore sed eaque est. Quaerat aut est fugiat.</p>
+                    <div class="profile">
+                        <img src="images/electronic-store-reviewer-avatar-image-3.jpg" alt="">
+                        <h4>Rafael Stokes</h4>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="stars margin-0">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p>Dolorem et cumque consequuntur consequuntur cumque eligendi voluptate. Tempore accusamus tempore consectetur dolor aliquid.</p>
+                    <div class="profile">
+                        <img src="images/electronic-store-reviewer-avatar-image-1.jpg" alt="">
+                        <h4>Chelsea Turner</h4>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="stars margin-0">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p>Et eum neque ipsum quaerat ratione qui dolore eos. Numquam quo vel amet expedita eius facere minima. Dolor et saepe consequuntur.</p>
+                    <div class="profile">
+                        <img src="images/electronic-store-reviewer-avatar-image-6.jpg" alt="">
+                        <h4>	
+                            Jacqueline Mueller</h4>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="stars margin-0">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p>Itaque dicta rerum aliquam sit corporis iste omnis. Officia veritatis vel labore et dolor iste velit distinctio.</p>
+                    <div class="profile">
+                        <img src="images/electronic-store-reviewer-avatar-image-2.jpg" alt="">
+                        <h4>	
+                            Olive Borer</h4>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="stars margin-0">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p>In saepe veniam. Rerum excepturi dolor voluptatibus asperiores ad ut. Veniam molestiae tenetur velit voluptatum.</p>
+                    <div class="profile">
+                        <img src="images/electronic-store-reviewer-avatar-image-5.jpg" alt="">
+                        <h4>	
+                            Priscilla Jacobson</h4>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="stars margin-0">
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                        <i class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p>Saepe doloribus deserunt in. At beatae neque pariatur harum vel.</p>
+                    <div class="profile">
+                        <img src="images/electronic-store-reviewer-avatar-image-4.jpg" alt="">
+                        <h4>	
+                            Joseph Reinger</h4>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+
+         <!-- Customer Support -->
+
+         <div class="support">
+            <div class="contact-info">
+                <hr>
+                <div class="contacts">
+                    <div class="contact">
+                        <p>Expert advice</p>
+                        <h2>123-456-7890</h2>
+                    </div>
+                    <div class="contact">
+                        <p>Customer service</p>
+                        <h2>1-222-345-6789</h2>
+                    </div>
+                    <div class="contact">
+                        <p>Have any questions?</p>
+                        <h2>Contact Us</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-img">
+                <img src="images/electronic-store-support-team.png" alt="">
+            </div>
+         </div>
+
+
+         <!-- footer -->
+
+         <div class="footer">
+            <div class="newsletter">
+                <div class="newsletter-sec">
+                    <div class="newsletter-details">
+                        <i></i>
+                        <h2>Subscribe to our newsletter</h2>
+                    </div>
+                    <div>
+                        <p>Sign up for all the latest news and special offers</p>
+                    </div>
+                </div>
+                <div class="newsletter-sec1">
+                    <input type="email" class="email-input" placeholder="Your email">
+                    <input type="button" value="Subscribe" class="sub-btn">
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="links">
+                <div>
+                    <img src="images/electronic-store-logo-mono.svg" alt="">
+                </div>
+                <div class="link-directories">
+                    <h2>Shop</h2>
+                    <ul>
+                        <li><a href="#">Hot deals</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Brands</a></li>
+                        <li><a href="#">Rabates</a></li>
+                        <li><a href="#">Weekly deals</a></li>
+                    </ul>
+                </div>
+                <div class="link-directories">
+                    <h2>Need help?</h2>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Order tracking</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="link-directories">
+                    <h2>Contact</h2>
+                    <ul>
+                        <li><a href="#">123 Fifth Avenue, New York, NY 10160</a></li>
+                        <li><a href="#">larrybobby247@gmail.com</a></li>
+                        <li><a href="#">+2349025504256</a></li>
+                        
+                    </ul>
+                </div>
+            </div>
+         </div>
+
+
+         <!-- copyright -->
+
+         <div class="copyright">
+            <div>
+                <p>© 2025 Ecommerce website design. Powered by Larrybobby</p>
+            </div>
+            <div class="payments">
+                <img src="images/electronic-store-footer-payment-gateway-icon.png" alt="">
+            </div>
+         </div>
+
+         <!-- Show alert when you add and delete -->
+         <div class="show-alert">
+            <div>Product added to cart!</div>
+         </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
